@@ -1,0 +1,48 @@
+*{
+margin: 0;
+padding: 0;
+box-sizing: border-box;
+background-image: url(Hearts\ wallpaper\ could\ grace\ you\ phone\ screen\ all….jpg);
+background-repeat: no-repeat;
+background-size: cover;
+background-position: center;
+
+}
+body{
+    font-family:'Times New Roman', Times, serif;
+    height:500px;
+    font-size: 100px;
+    font-weight: bolder;
+    text-align: center;
+    color: rgb(252, 252, 252);
+
+}
+.question{
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 50px;
+    text-align: center;
+}
+/* .btn{
+     text-decoration: none;
+     color:rgb(245, 116, 137);
+     font-weight: 500px;
+     transition: color 0.3s;
+
+} */
+
+.val-btn{
+    color: red;
+    background-color: white !important;
+    background-image: none !important;
+    padding: 18px 40px;
+    font-size: 20px;
+    cursor: pointer;
+    border: 2px solid red;
+    border-radius: 10px;
+    
+}
+.val-btn:hover{
+    background-color: red;
+    color: red;
+    transition: 0.3 ease;
+}
